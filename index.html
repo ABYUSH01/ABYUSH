@@ -1,22 +1,108 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Yusha'u Muhammad - Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yusha'u Muhammad | Cloud Engineering Student</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial,sans-serif}
+body{background:#0f172a;color:#fff;line-height:1.6}
+a{color:#38bdf8;text-decoration:none}
+header{padding:20px 5%;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:22px;font-weight:800}
+.logo span{color:#38bdf8}
+nav a{margin-left:20px;color:#cbd5e1;font-weight:600}
+.hero{padding:80px 5% 60px;text-align:center;background:linear-gradient(180deg,#0f172a,#1e293b)}
+.hero h1{font-size:48px;line-height:1.1}
+.hero h1 span{color:#38bdf8}
+.hero p{color:#94a3b8;max-width:650px;margin:20px auto;font-size:18px}
+.badge{background:#38bdf8;color:#0f172a;padding:8px 18px;border-radius:30px;font-weight:700;font-size:14px;display:inline-block}
+.btns{margin-top:30px}
+.btn{padding:14px 28px;border-radius:30px;font-weight:700;display:inline-block;margin:5px}
+.btn-blue{background:#38bdf8;color:#0f172a}
+.btn-outline{border:2px solid #38bdf8;color:#fff}
+section{padding:60px 5%;max-width:1000px;margin:auto}
+h2{font-size:30px;margin-bottom:20px;text-align:center}
+h2 span{color:#38bdf8}
+.card{background:#1e293b;padding:25px;border-radius:16px;margin:10px 0}
+.skills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.skill{background:#1e293b;border:1px solid #38bdf8;padding:10px 20px;border-radius:30px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.contact{text-align:center;background:#1e293b;border-radius:20px;padding:40px 20px}
+footer{text-align:center;padding:25px;color:#94a3b8;font-size:14px}
+@media(max-width:700px){.hero h1{font-size:32px}.grid{grid-template-columns:1fr}nav{display:none}}
+</style>
 </head>
-<body style="text-align:center; font-family:Arial; background-color:#f2f2f2; padding-top:80px;">
+<body>
 
-<h1 style="color:#232F3E;">Hello, I am Yusha'u Muhammad</h1>
-<p style="font-size:18px;">Welcome to my first website on AWS!</p>
-<p>I am a Cloud Computing student from Kano, Nigeria.</p>
+<header>
+<div class="logo">YUSHA'U<span>.DEV</span></div>
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
 
-<br>
-<p style="background:white; display:inline-block; padding:15px 30px; border-radius:10px;">
-<strong>My Skills:</strong> AWS | HTML | Cloud
-</p>
+<div class="hero">
+<span class="badge">iDICE North West Skills-to-Job Program</span>
+<p style="color:#38bdf8;font-weight:700;letter-spacing:2px;margin-top:20px">HELLO, I'M</p>
+<h1>Yusha'u <span>Muhammad</span></h1>
+<p>Cloud Engineering Student at iDICE North West Skills-to-Job Program.</p>
+<div class="btns">
+<a class="btn btn-blue" href="#projects">View My Work</a>
+<a class="btn btn-outline" href="#contact">Contact Me</a>
+</div>
+</div>
 
-<br><br>
-<p>WhatsApp: 0701 492 9764</p>
-<p>Email: Abyush017@gmail.com</p>
+<section id="about">
+<h2>About <span>Me</span></h2>
+<div class="card">
+<p>Hello! My name is <b>Yusha'u Muhammad</b>. I am a <b>Cloud Engineering student</b> under the <b>iDICE North West Skills-to-Job Program</b>.</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>My <span>Skills</span></h2>
+<div class="skills">
+<div class="skill">HTML</div>
+<div class="skill">CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Git & GitHub</div>
+<div class="skill">AWS</div>
+<div class="skill">Microsoft Azure</div>
+<div class="skill">Cloud Engineering</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>My <span>Projects</span></h2>
+<div class="grid">
+<div class="card">
+<h3>🌐 Personal Portfolio</h3>
+<p>My first website deployed on Azure Static Web Apps. Built with HTML & CSS.</p><br>
+<p><b>Tech:</b> HTML, CSS, Azure</p>
+</div>
+<div class="card">
+<h3>☁️ Cloud Journey - iDICE</h3>
+<p>Currently training in Cloud Engineering under the iDICE North West Skills-to-Job Program.</p><br>
+<p><b>Status:</b> In Progress</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="contact">
+<h2>Let's Work <span>Together</span></h2>
+<p style="color:#cbd5e1;margin:15px 0">Do you have a project or you want to learn together? Reach me:</p>
+<p><b>Email:</b> Abyush1017@gmail.com</p>
+<p><b>Location:</b> Kano, Nigeria</p><br>
+<a class="btn btn-blue" href="mailto:Abyush1017@gmail.com">Send Me An Email</a>
+</div>
+</section>
+
+<footer>© 2026 Yusha'u Muhammad | iDICE North West Skills-to-Job Program</footer>
 
 </body>
 </html>
